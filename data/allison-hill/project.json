@@ -1,0 +1,12 @@
+{
+  "name": "Allison Hill",
+  "production_type": "tvshow",
+  "start_date": "2026-05-24",
+  "budget": {
+    "name": "Production Budget",
+    "description": "Labor, hardware, and license costs.",
+    "currency": "USD",
+    "amount": 2000000,
+    "duration_days": 180
+  }
+}

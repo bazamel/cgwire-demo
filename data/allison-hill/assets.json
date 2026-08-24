@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Lama",
+    "asset_type": "Characters"
+  },
+  {
+    "name": "Oti",
+    "asset_type": "Characters"
+  },
+  {
+    "name": "Pingoo",
+    "asset_type": "Characters"
+  },
+  {
+    "name": "Mine",
+    "asset_type": "Environment"
+  },
+  {
+    "name": "Pool",
+    "asset_type": "Environment"
+  },
+  {
+    "name": "Railroad",
+    "asset_type": "Environment"
+  },
+  {
+    "name": "Oil Machine",
+    "asset_type": "Environment"
+  },
+  {
+    "name": "Smoke",
+    "asset_type": "FX"
+  },
+  {
+    "name": "Wind",
+    "asset_type": "FX"
+  },
+  {
+    "name": "Berry",
+    "asset_type": "Props"
+  },
+  {
+    "name": "Flower",
+    "asset_type": "Props"
+  },
+  {
+    "name": "Mine Cart",
+    "asset_type": "Props"
+  },
+  {
+    "name": "Train",
+    "asset_type": "Props"
+  }
+]

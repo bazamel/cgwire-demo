@@ -36,8 +36,10 @@ cd cgwire-demo
 python demo.py
 ```
 
-# New Modular Script
+## Usage
 
 ```bash
-python generate.py
+python build.py
+./stop.sh && ./reset.sh && nohup ./run.sh > run.log 2>&1 & disown
+python load.py
 ```
