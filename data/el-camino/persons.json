@@ -1,0 +1,302 @@
+[
+  {
+    "role": "admin"
+  },
+  {
+    "role": "client",
+    "first_name": "Danielle",
+    "last_name": "Johnson",
+    "email": "danielle.johnson.37048@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": null,
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "client",
+    "first_name": "John",
+    "last_name": "Taylor",
+    "email": "john.taylor.14434@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": null,
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "supervisor",
+    "first_name": "Erica",
+    "last_name": "Mcclain",
+    "email": "erica.mcclain.12395@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Concept",
+    "contract_type": "open-ended",
+    "position": "lead",
+    "daily_salary": "500"
+  },
+  {
+    "role": "manager",
+    "first_name": "Brittany",
+    "last_name": "Johnson",
+    "email": "brittany.johnson.13280@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Concept",
+    "contract_type": "open-ended",
+    "position": "lead",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Jeffery",
+    "last_name": "Wagner",
+    "email": "jeffery.wagner.4478@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Concept",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Anna",
+    "last_name": "Baldwin",
+    "email": "anna.baldwin.92924@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Concept",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Amy",
+    "last_name": "Robinson",
+    "email": "amy.robinson.78236@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Concept",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "supervisor",
+    "first_name": "Joshua",
+    "last_name": "Booth",
+    "email": "joshua.booth.21926@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Layout",
+    "contract_type": "open-ended",
+    "position": "lead",
+    "daily_salary": "500"
+  },
+  {
+    "role": "manager",
+    "first_name": "Helen",
+    "last_name": "Peterson",
+    "email": "helen.peterson.21379@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Layout",
+    "contract_type": "open-ended",
+    "position": "lead",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Jason",
+    "last_name": "Gallagher",
+    "email": "jason.gallagher.14396@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Layout",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Christopher",
+    "last_name": "Davis",
+    "email": "christopher.davis.46082@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Layout",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Cassandra",
+    "last_name": "Roman",
+    "email": "cassandra.roman.96647@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Layout",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "supervisor",
+    "first_name": "Stephen",
+    "last_name": "Martinez",
+    "email": "stephen.martinez.50615@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Animation",
+    "contract_type": "open-ended",
+    "position": "lead",
+    "daily_salary": "500"
+  },
+  {
+    "role": "manager",
+    "first_name": "Christian",
+    "last_name": "Carter",
+    "email": "christian.carter.83397@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Animation",
+    "contract_type": "open-ended",
+    "position": "lead",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Christine",
+    "last_name": "Hensley",
+    "email": "christine.hensley.76674@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Animation",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "James",
+    "last_name": "Jones",
+    "email": "james.jones.87673@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Animation",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Jeremy",
+    "last_name": "Roberts",
+    "email": "jeremy.roberts.11458@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Animation",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "supervisor",
+    "first_name": "Melissa",
+    "last_name": "Delacruz",
+    "email": "melissa.delacruz.50823@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "FX",
+    "contract_type": "open-ended",
+    "position": "lead",
+    "daily_salary": "500"
+  },
+  {
+    "role": "manager",
+    "first_name": "Joshua",
+    "last_name": "Reid",
+    "email": "joshua.reid.48819@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "FX",
+    "contract_type": "open-ended",
+    "position": "lead",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Francisco",
+    "last_name": "Kelly",
+    "email": "francisco.kelly.88841@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "FX",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Joseph",
+    "last_name": "Zuniga",
+    "email": "joseph.zuniga.85939@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "FX",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Charles",
+    "last_name": "Reid",
+    "email": "charles.reid.71010@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "FX",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "supervisor",
+    "first_name": "Jessica",
+    "last_name": "Martin",
+    "email": "jessica.martin.50735@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Compositing",
+    "contract_type": "open-ended",
+    "position": "lead",
+    "daily_salary": "500"
+  },
+  {
+    "role": "manager",
+    "first_name": "Joseph",
+    "last_name": "Schaefer",
+    "email": "joseph.schaefer.91198@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Compositing",
+    "contract_type": "open-ended",
+    "position": "lead",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Angela",
+    "last_name": "Cohen",
+    "email": "angela.cohen.8331@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Compositing",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Jeremy",
+    "last_name": "Johnson",
+    "email": "jeremy.johnson.42347@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Compositing",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  },
+  {
+    "role": "user",
+    "first_name": "Richard",
+    "last_name": "Jones",
+    "email": "richard.jones.75341@cg-wire.com",
+    "phone": "+33 6 82 38 19 08",
+    "department": "Compositing",
+    "contract_type": "open-ended",
+    "position": "artist",
+    "daily_salary": "500"
+  }
+]

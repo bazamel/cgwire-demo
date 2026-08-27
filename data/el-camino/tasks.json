@@ -1,0 +1,7240 @@
+[
+  {
+    "entity_type": "episode",
+    "entity_ref": {
+      "episode": "E00000"
+    },
+    "task_type": "Script",
+    "for_entity": "Episode",
+    "final_status": "Done",
+    "assignee_email": "amy.robinson.78236@cg-wire.com",
+    "start_date": "2026-05-27",
+    "due_date": "2026-06-10",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-05-27T00:18:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-05-30T13:46:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-06T13:20:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH08.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-10T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-05-27",
+        "duration_minutes": 406
+      },
+      {
+        "date": "2026-05-28",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-05-29",
+        "duration_minutes": 405
+      },
+      {
+        "date": "2026-06-01",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-02",
+        "duration_minutes": 391
+      },
+      {
+        "date": "2026-06-03",
+        "duration_minutes": 435
+      },
+      {
+        "date": "2026-06-04",
+        "duration_minutes": 451
+      },
+      {
+        "date": "2026-06-05",
+        "duration_minutes": 443
+      },
+      {
+        "date": "2026-06-08",
+        "duration_minutes": 418
+      },
+      {
+        "date": "2026-06-09",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 434
+      }
+    ],
+    "done_date": "2026-06-10T00:00:00"
+  },
+  {
+    "entity_type": "episode",
+    "entity_ref": {
+      "episode": "E00000"
+    },
+    "task_type": "Voice Over",
+    "for_entity": "Episode",
+    "final_status": "Work In Progress",
+    "assignee_email": "francisco.kelly.88841@cg-wire.com",
+    "start_date": "2026-06-10",
+    "due_date": "2026-06-17",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-10T00:13:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-11T19:25:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 679
+      },
+      {
+        "date": "2026-06-11",
+        "duration_minutes": 412
+      },
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 445
+      },
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 433
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 394
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 391
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "episode",
+    "entity_ref": {
+      "episode": "E00000"
+    },
+    "task_type": "Delivery",
+    "for_entity": "Episode",
+    "final_status": "Todo",
+    "assignee_email": "christopher.davis.46082@cg-wire.com",
+    "start_date": "2026-07-15",
+    "due_date": "2026-07-22",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-15T00:03:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 471
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 444
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 389
+      },
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 427
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 426
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 454
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "sequence",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000"
+    },
+    "task_type": "Previz",
+    "for_entity": "Sequence",
+    "final_status": "Done",
+    "assignee_email": "christopher.davis.46082@cg-wire.com",
+    "start_date": "2026-05-27",
+    "due_date": "2026-06-06",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-05-27T00:32:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-05-29T13:03:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-03T12:11:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH02.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-06T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-05-27",
+        "duration_minutes": 655
+      },
+      {
+        "date": "2026-05-28",
+        "duration_minutes": 396
+      },
+      {
+        "date": "2026-05-29",
+        "duration_minutes": 473
+      },
+      {
+        "date": "2026-06-01",
+        "duration_minutes": 389
+      },
+      {
+        "date": "2026-06-02",
+        "duration_minutes": 428
+      },
+      {
+        "date": "2026-06-03",
+        "duration_minutes": 415
+      },
+      {
+        "date": "2026-06-04",
+        "duration_minutes": 472
+      },
+      {
+        "date": "2026-06-05",
+        "duration_minutes": 446
+      }
+    ],
+    "done_date": "2026-06-06T00:00:00"
+  },
+  {
+    "entity_type": "sequence",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000"
+    },
+    "task_type": "Editing",
+    "for_entity": "Sequence",
+    "final_status": "Waiting For Approval",
+    "assignee_email": "jeremy.johnson.42347@cg-wire.com",
+    "start_date": "2026-06-06",
+    "due_date": "2026-06-13",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-06T00:00:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-07T19:27:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-11T07:32:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-08",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-09",
+        "duration_minutes": 407
+      },
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 426
+      },
+      {
+        "date": "2026-06-11",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 400
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "sequence",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000"
+    },
+    "task_type": "Color Grading",
+    "for_entity": "Sequence",
+    "final_status": "Todo",
+    "assignee_email": "angela.cohen.8331@cg-wire.com",
+    "start_date": "2026-06-13",
+    "due_date": "2026-06-20",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-13T00:58:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 413
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 476
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 448
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 394
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00000"
+    },
+    "task_type": "Storyboard",
+    "for_entity": "Shot",
+    "final_status": "Waiting For Approval",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-05-27",
+    "due_date": "2026-06-03",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-05-27T00:51:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-05-28T18:39:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-01T06:30:00",
+        "preview_path": "fixtures/th_shots/ep01/SB/caminandes_llamigos_E01_SE01_SH01.png",
+        "set_as_main_preview": true
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-05-27",
+        "duration_minutes": 419
+      },
+      {
+        "date": "2026-05-28",
+        "duration_minutes": 403
+      },
+      {
+        "date": "2026-05-29",
+        "duration_minutes": 436
+      },
+      {
+        "date": "2026-06-01",
+        "duration_minutes": 467
+      },
+      {
+        "date": "2026-06-02",
+        "duration_minutes": 393
+      },
+      {
+        "date": "2026-06-03",
+        "duration_minutes": 360
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00000"
+    },
+    "task_type": "Layout",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "jason.gallagher.14396@cg-wire.com",
+    "start_date": "2026-06-03",
+    "due_date": "2026-06-10",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-03T00:55:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-03",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-04",
+        "duration_minutes": 697
+      },
+      {
+        "date": "2026-06-05",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-08",
+        "duration_minutes": 448
+      },
+      {
+        "date": "2026-06-09",
+        "duration_minutes": 370
+      },
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 427
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00000"
+    },
+    "task_type": "Animation",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-06-10",
+    "due_date": "2026-06-24",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-10T00:42:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-11",
+        "duration_minutes": 404
+      },
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 477
+      },
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 418
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 440
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 439
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 423
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 671
+      },
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 527
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 447
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 446
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00000"
+    },
+    "task_type": "Lighting",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-06-24",
+    "due_date": "2026-06-29",
+    "estimation_minutes": 2400,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-24T00:27:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 432
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 379
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 400
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 426
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00000"
+    },
+    "task_type": "FX",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-06-29",
+    "due_date": "2026-07-06",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-29T00:08:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 436
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 366
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 613
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 440
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 436
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00000"
+    },
+    "task_type": "Rendering",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "christine.hensley.76674@cg-wire.com",
+    "start_date": "2026-07-06",
+    "due_date": "2026-07-10",
+    "estimation_minutes": 1920,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-06T00:59:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 408
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 467
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 453
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 533
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00000"
+    },
+    "task_type": "Compositing",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "angela.cohen.8331@cg-wire.com",
+    "start_date": "2026-07-10",
+    "due_date": "2026-07-17",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-10T00:50:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 429
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 607
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 609
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 459
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 379
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 431
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00001"
+    },
+    "task_type": "Storyboard",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-06-03",
+    "due_date": "2026-06-10",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-03T00:04:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-04T19:16:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-08T06:08:00",
+        "preview_path": "fixtures/th_shots/ep01/SB/caminandes_llamigos_E01_SE01_SH02.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-10T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-03",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-04",
+        "duration_minutes": 409
+      },
+      {
+        "date": "2026-06-05",
+        "duration_minutes": 469
+      },
+      {
+        "date": "2026-06-08",
+        "duration_minutes": 438
+      },
+      {
+        "date": "2026-06-09",
+        "duration_minutes": 475
+      },
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 557
+      }
+    ],
+    "done_date": "2026-06-10T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00001"
+    },
+    "task_type": "Layout",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "christopher.davis.46082@cg-wire.com",
+    "start_date": "2026-06-10",
+    "due_date": "2026-06-17",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-10T00:42:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-11T19:22:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-15T06:38:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-17T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-11",
+        "duration_minutes": 373
+      },
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 388
+      },
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 406
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 422
+      }
+    ],
+    "done_date": "2026-06-17T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00001"
+    },
+    "task_type": "Animation",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-06-17",
+    "due_date": "2026-07-01",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-17T00:59:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-20T13:24:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-27T12:13:00",
+        "preview_path": "fixtures/th_shots/ep01/Anim/caminandes_llamigos_E01_SE01_SH02.mp4",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-01T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 460
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 669
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 435
+      },
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 419
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 288
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 341
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 320
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 294
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 719
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 415
+      }
+    ],
+    "done_date": "2026-07-01T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00001"
+    },
+    "task_type": "Lighting",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "christopher.davis.46082@cg-wire.com",
+    "start_date": "2026-07-01",
+    "due_date": "2026-07-06",
+    "estimation_minutes": 2400,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-01T00:31:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-02T06:32:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-04T19:55:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH02.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-06T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 389
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 409
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 436
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 474
+      }
+    ],
+    "done_date": "2026-07-06T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00001"
+    },
+    "task_type": "FX",
+    "for_entity": "Shot",
+    "final_status": "Waiting For Approval",
+    "assignee_email": "francisco.kelly.88841@cg-wire.com",
+    "start_date": "2026-07-06",
+    "due_date": "2026-07-13",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-06T00:09:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-07T19:09:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-11T06:04:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 454
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 429
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 442
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 456
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 480
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00001"
+    },
+    "task_type": "Rendering",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.johnson.42347@cg-wire.com",
+    "start_date": "2026-07-13",
+    "due_date": "2026-07-17",
+    "estimation_minutes": 1920,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-13T00:35:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 409
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 424
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 418
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 401
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00001"
+    },
+    "task_type": "Compositing",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.johnson.42347@cg-wire.com",
+    "start_date": "2026-07-17",
+    "due_date": "2026-07-24",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-17T00:47:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 319
+      },
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 421
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 443
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 398
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 433
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 369
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00002"
+    },
+    "task_type": "Storyboard",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jeffery.wagner.4478@cg-wire.com",
+    "start_date": "2026-06-10",
+    "due_date": "2026-06-17",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-10T00:25:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-11T18:42:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-15T06:35:00",
+        "preview_path": "fixtures/th_shots/ep01/SB/caminandes_llamigos_E01_SE01_SH03.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-17T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 451
+      },
+      {
+        "date": "2026-06-11",
+        "duration_minutes": 437
+      },
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 397
+      },
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 395
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 559
+      }
+    ],
+    "done_date": "2026-06-17T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00002"
+    },
+    "task_type": "Layout",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "christopher.davis.46082@cg-wire.com",
+    "start_date": "2026-06-17",
+    "due_date": "2026-06-24",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-17T00:38:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-18T19:05:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-22T06:14:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-24T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 298
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 576
+      },
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 450
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 412
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 415
+      }
+    ],
+    "done_date": "2026-06-24T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00002"
+    },
+    "task_type": "Animation",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-06-24",
+    "due_date": "2026-07-08",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-24T00:42:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-27T14:00:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-04T12:48:00",
+        "preview_path": "fixtures/th_shots/ep01/Anim/caminandes_llamigos_E01_SE01_SH03.mp4",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-08T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 274
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 716
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 385
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 416
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 680
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 377
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 378
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 417
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 395
+      }
+    ],
+    "done_date": "2026-07-08T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00002"
+    },
+    "task_type": "Lighting",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "francisco.kelly.88841@cg-wire.com",
+    "start_date": "2026-07-08",
+    "due_date": "2026-07-13",
+    "estimation_minutes": 2400,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-08T00:43:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-09T06:27:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-11T19:05:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH03.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-13T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 278
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 264
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 240
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 240
+      }
+    ],
+    "done_date": "2026-07-13T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00002"
+    },
+    "task_type": "FX",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "charles.reid.71010@cg-wire.com",
+    "start_date": "2026-07-13",
+    "due_date": "2026-07-20",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-13T00:39:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-14T19:48:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-18T07:38:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-20T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 641
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 458
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 474
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 427
+      },
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 631
+      }
+    ],
+    "done_date": "2026-07-20T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00002"
+    },
+    "task_type": "Rendering",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-07-20",
+    "due_date": "2026-07-24",
+    "estimation_minutes": 1920,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-20T00:06:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-21T01:39:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-23T00:54:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH03.mp4",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-24T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 398
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 404
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 375
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 422
+      }
+    ],
+    "done_date": "2026-07-24T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00002"
+    },
+    "task_type": "Compositing",
+    "for_entity": "Shot",
+    "final_status": "Work In Progress",
+    "assignee_email": "angela.cohen.8331@cg-wire.com",
+    "start_date": "2026-07-24",
+    "due_date": "2026-07-31",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-24T00:52:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-25T19:32:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 370
+      },
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-07-28",
+        "duration_minutes": 449
+      },
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 453
+      },
+      {
+        "date": "2026-07-30",
+        "duration_minutes": 392
+      },
+      {
+        "date": "2026-07-31",
+        "duration_minutes": 480
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00003"
+    },
+    "task_type": "Storyboard",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "amy.robinson.78236@cg-wire.com",
+    "start_date": "2026-06-17",
+    "due_date": "2026-06-24",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-17T00:21:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-18T18:40:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-22T07:54:00",
+        "preview_path": "fixtures/th_shots/ep01/SB/caminandes_llamigos_E01_SE01_SH04.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-24T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 448
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 386
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 408
+      },
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 361
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 443
+      }
+    ],
+    "done_date": "2026-06-24T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00003"
+    },
+    "task_type": "Layout",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jason.gallagher.14396@cg-wire.com",
+    "start_date": "2026-06-24",
+    "due_date": "2026-07-01",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-24T00:36:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-25T18:48:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-29T07:01:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-01T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 435
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 442
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 405
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 423
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 705
+      }
+    ],
+    "done_date": "2026-07-01T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00003"
+    },
+    "task_type": "Animation",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-07-01",
+    "due_date": "2026-07-15",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-01T00:05:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-04T13:22:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-11T12:54:00",
+        "preview_path": "fixtures/th_shots/ep01/Anim/caminandes_llamigos_E01_SE01_SH04.mp4",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-15T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 305
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 445
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 377
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 457
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 392
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 374
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 458
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 468
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 464
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 390
+      }
+    ],
+    "done_date": "2026-07-15T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00003"
+    },
+    "task_type": "Lighting",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jeremy.johnson.42347@cg-wire.com",
+    "start_date": "2026-07-15",
+    "due_date": "2026-07-20",
+    "estimation_minutes": 2400,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-15T00:53:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-16T06:10:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-18T19:00:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH04.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-20T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 289
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 302
+      },
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 299
+      }
+    ],
+    "done_date": "2026-07-20T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00003"
+    },
+    "task_type": "FX",
+    "for_entity": "Shot",
+    "final_status": "Work In Progress",
+    "assignee_email": "charles.reid.71010@cg-wire.com",
+    "start_date": "2026-07-20",
+    "due_date": "2026-07-27",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-20T00:30:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-21T19:25:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 89
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 379
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 363
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 445
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 549
+      },
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 411
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00003"
+    },
+    "task_type": "Rendering",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-07-27",
+    "due_date": "2026-07-31",
+    "estimation_minutes": 1920,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-27T00:19:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 398
+      },
+      {
+        "date": "2026-07-28",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 419
+      },
+      {
+        "date": "2026-07-30",
+        "duration_minutes": 400
+      },
+      {
+        "date": "2026-07-31",
+        "duration_minutes": 427
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00003"
+    },
+    "task_type": "Compositing",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "richard.jones.75341@cg-wire.com",
+    "start_date": "2026-07-31",
+    "due_date": "2026-08-07",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-31T00:50:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-31",
+        "duration_minutes": 425
+      },
+      {
+        "date": "2026-08-03",
+        "duration_minutes": 416
+      },
+      {
+        "date": "2026-08-04",
+        "duration_minutes": 404
+      },
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 475
+      },
+      {
+        "date": "2026-08-06",
+        "duration_minutes": 461
+      },
+      {
+        "date": "2026-08-07",
+        "duration_minutes": 480
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00004"
+    },
+    "task_type": "Storyboard",
+    "for_entity": "Shot",
+    "final_status": "Work In Progress",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-06-24",
+    "due_date": "2026-07-01",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-24T00:46:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-25T19:06:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 675
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 428
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 403
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 449
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 364
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00004"
+    },
+    "task_type": "Layout",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "cassandra.roman.96647@cg-wire.com",
+    "start_date": "2026-07-01",
+    "due_date": "2026-07-08",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-01T00:24:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 375
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 409
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 410
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 625
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 366
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00004"
+    },
+    "task_type": "Animation",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-07-08",
+    "due_date": "2026-07-22",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-08T00:22:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 346
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 262
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 252
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 256
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 330
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 392
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 409
+      },
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 322
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 316
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 345
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 240
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 298
+      },
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 480
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00004"
+    },
+    "task_type": "Lighting",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "charles.reid.71010@cg-wire.com",
+    "start_date": "2026-07-22",
+    "due_date": "2026-07-27",
+    "estimation_minutes": 2400,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-22T00:47:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 357
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 275
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 171
+      },
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 309
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00004"
+    },
+    "task_type": "FX",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-07-27",
+    "due_date": "2026-08-03",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-27T00:44:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 423
+      },
+      {
+        "date": "2026-07-28",
+        "duration_minutes": 366
+      },
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 409
+      },
+      {
+        "date": "2026-07-30",
+        "duration_minutes": 456
+      },
+      {
+        "date": "2026-07-31",
+        "duration_minutes": 428
+      },
+      {
+        "date": "2026-08-03",
+        "duration_minutes": 584
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00004"
+    },
+    "task_type": "Rendering",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "amy.robinson.78236@cg-wire.com",
+    "start_date": "2026-08-03",
+    "due_date": "2026-08-07",
+    "estimation_minutes": 1920,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-03T00:07:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-03",
+        "duration_minutes": 428
+      },
+      {
+        "date": "2026-08-04",
+        "duration_minutes": 452
+      },
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 422
+      },
+      {
+        "date": "2026-08-06",
+        "duration_minutes": 449
+      },
+      {
+        "date": "2026-08-07",
+        "duration_minutes": 413
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00004"
+    },
+    "task_type": "Compositing",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "angela.cohen.8331@cg-wire.com",
+    "start_date": "2026-08-07",
+    "due_date": "2026-08-14",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-07T00:14:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-07",
+        "duration_minutes": 671
+      },
+      {
+        "date": "2026-08-10",
+        "duration_minutes": 462
+      },
+      {
+        "date": "2026-08-11",
+        "duration_minutes": 479
+      },
+      {
+        "date": "2026-08-12",
+        "duration_minutes": 573
+      },
+      {
+        "date": "2026-08-13",
+        "duration_minutes": 424
+      },
+      {
+        "date": "2026-08-14",
+        "duration_minutes": 365
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00005"
+    },
+    "task_type": "Storyboard",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-07-01",
+    "due_date": "2026-07-08",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-01T00:11:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-02T19:10:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-06T06:09:00",
+        "preview_path": "fixtures/th_shots/ep01/SB/caminandes_llamigos_E01_SE01_SH06.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-08T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 356
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 397
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 699
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 705
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 434
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 477
+      }
+    ],
+    "done_date": "2026-07-08T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00005"
+    },
+    "task_type": "Layout",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jason.gallagher.14396@cg-wire.com",
+    "start_date": "2026-07-08",
+    "due_date": "2026-07-15",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-08T00:12:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-09T18:54:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-13T06:14:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-15T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 409
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 421
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 429
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 408
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 433
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 368
+      }
+    ],
+    "done_date": "2026-07-15T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00005"
+    },
+    "task_type": "Animation",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-07-15",
+    "due_date": "2026-07-29",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-15T00:01:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-18T13:37:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-25T13:26:00",
+        "preview_path": "fixtures/th_shots/ep01/Anim/caminandes_llamigos_E01_SE01_SH06.mp4",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-29T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 428
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 430
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 460
+      },
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 406
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 458
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 370
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 440
+      },
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 412
+      },
+      {
+        "date": "2026-07-28",
+        "duration_minutes": 414
+      },
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 454
+      }
+    ],
+    "done_date": "2026-07-29T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00005"
+    },
+    "task_type": "Lighting",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "francisco.kelly.88841@cg-wire.com",
+    "start_date": "2026-07-29",
+    "due_date": "2026-08-03",
+    "estimation_minutes": 2400,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-29T00:21:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-30T06:52:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-01T19:28:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH06.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-03T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 379
+      },
+      {
+        "date": "2026-07-30",
+        "duration_minutes": 441
+      },
+      {
+        "date": "2026-07-31",
+        "duration_minutes": 407
+      },
+      {
+        "date": "2026-08-03",
+        "duration_minutes": 402
+      },
+      {
+        "date": "2026-08-04",
+        "duration_minutes": 420
+      },
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 382
+      }
+    ],
+    "done_date": "2026-08-03T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00005"
+    },
+    "task_type": "FX",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-08-03",
+    "due_date": "2026-08-10",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-03T00:29:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-04T18:52:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-08T06:06:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-10T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-03",
+        "duration_minutes": 136
+      },
+      {
+        "date": "2026-08-04",
+        "duration_minutes": 436
+      },
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 423
+      },
+      {
+        "date": "2026-08-06",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-08-07",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-08-10",
+        "duration_minutes": 648
+      }
+    ],
+    "done_date": "2026-08-10T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00005"
+    },
+    "task_type": "Rendering",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-08-10",
+    "due_date": "2026-08-14",
+    "estimation_minutes": 1920,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-10T00:15:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-11T01:30:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-13T00:20:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH06.mp4",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-14T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-10",
+        "duration_minutes": 372
+      },
+      {
+        "date": "2026-08-11",
+        "duration_minutes": 372
+      },
+      {
+        "date": "2026-08-12",
+        "duration_minutes": 458
+      },
+      {
+        "date": "2026-08-13",
+        "duration_minutes": 401
+      },
+      {
+        "date": "2026-08-14",
+        "duration_minutes": 474
+      }
+    ],
+    "done_date": "2026-08-14T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00005"
+    },
+    "task_type": "Compositing",
+    "for_entity": "Shot",
+    "final_status": "Waiting For Approval",
+    "assignee_email": "richard.jones.75341@cg-wire.com",
+    "start_date": "2026-08-14",
+    "due_date": "2026-08-21",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-14T00:50:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-15T19:49:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-19T06:53:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH06.png",
+        "set_as_main_preview": true
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-14",
+        "duration_minutes": 539
+      },
+      {
+        "date": "2026-08-17",
+        "duration_minutes": 410
+      },
+      {
+        "date": "2026-08-18",
+        "duration_minutes": 443
+      },
+      {
+        "date": "2026-08-19",
+        "duration_minutes": 379
+      },
+      {
+        "date": "2026-08-20",
+        "duration_minutes": 408
+      },
+      {
+        "date": "2026-08-21",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-08-24",
+        "duration_minutes": 382
+      },
+      {
+        "date": "2026-08-25",
+        "duration_minutes": 407
+      },
+      {
+        "date": "2026-08-26",
+        "duration_minutes": 478
+      },
+      {
+        "date": "2026-08-27",
+        "duration_minutes": 365
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00006"
+    },
+    "task_type": "Storyboard",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "amy.robinson.78236@cg-wire.com",
+    "start_date": "2026-07-08",
+    "due_date": "2026-07-15",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-08T00:12:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-09T19:29:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-13T06:30:00",
+        "preview_path": "fixtures/th_shots/ep01/SB/caminandes_llamigos_E01_SE01_SH07.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-15T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 695
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 384
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 411
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 386
+      }
+    ],
+    "done_date": "2026-07-15T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00006"
+    },
+    "task_type": "Layout",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jason.gallagher.14396@cg-wire.com",
+    "start_date": "2026-07-15",
+    "due_date": "2026-07-22",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-15T00:21:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-16T19:51:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-20T06:12:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-22T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 352
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 434
+      },
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 435
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 363
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 480
+      }
+    ],
+    "done_date": "2026-07-22T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00006"
+    },
+    "task_type": "Animation",
+    "for_entity": "Shot",
+    "final_status": "Retake",
+    "assignee_email": "christine.hensley.76674@cg-wire.com",
+    "start_date": "2026-07-22",
+    "due_date": "2026-08-05",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-22T00:58:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-25T12:36:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-01T12:29:00",
+        "preview_path": "fixtures/th_shots/ep01/Anim/caminandes_llamigos_E01_SE01_SH07.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Retake",
+        "text": "Changes requested",
+        "created_at": "2026-08-02T22:23:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 370
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 451
+      },
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 455
+      },
+      {
+        "date": "2026-07-28",
+        "duration_minutes": 413
+      },
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 466
+      },
+      {
+        "date": "2026-07-30",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-31",
+        "duration_minutes": 394
+      },
+      {
+        "date": "2026-08-03",
+        "duration_minutes": 478
+      },
+      {
+        "date": "2026-08-04",
+        "duration_minutes": 434
+      },
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 423
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00006"
+    },
+    "task_type": "Lighting",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-08-05",
+    "due_date": "2026-08-10",
+    "estimation_minutes": 2400,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-05T00:50:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 672
+      },
+      {
+        "date": "2026-08-06",
+        "duration_minutes": 439
+      },
+      {
+        "date": "2026-08-07",
+        "duration_minutes": 434
+      },
+      {
+        "date": "2026-08-10",
+        "duration_minutes": 593
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00006"
+    },
+    "task_type": "FX",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "francisco.kelly.88841@cg-wire.com",
+    "start_date": "2026-08-10",
+    "due_date": "2026-08-17",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-10T00:29:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-10",
+        "duration_minutes": 450
+      },
+      {
+        "date": "2026-08-11",
+        "duration_minutes": 459
+      },
+      {
+        "date": "2026-08-12",
+        "duration_minutes": 427
+      },
+      {
+        "date": "2026-08-13",
+        "duration_minutes": 434
+      },
+      {
+        "date": "2026-08-14",
+        "duration_minutes": 425
+      },
+      {
+        "date": "2026-08-17",
+        "duration_minutes": 480
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00006"
+    },
+    "task_type": "Rendering",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-08-17",
+    "due_date": "2026-08-21",
+    "estimation_minutes": 1920,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-17T00:16:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-17",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-08-18",
+        "duration_minutes": 424
+      },
+      {
+        "date": "2026-08-19",
+        "duration_minutes": 443
+      },
+      {
+        "date": "2026-08-20",
+        "duration_minutes": 456
+      },
+      {
+        "date": "2026-08-21",
+        "duration_minutes": 392
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00006"
+    },
+    "task_type": "Compositing",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.johnson.42347@cg-wire.com",
+    "start_date": "2026-08-21",
+    "due_date": "2026-08-28",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-21T00:43:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-21",
+        "duration_minutes": 387
+      },
+      {
+        "date": "2026-08-24",
+        "duration_minutes": 390
+      },
+      {
+        "date": "2026-08-25",
+        "duration_minutes": 423
+      },
+      {
+        "date": "2026-08-26",
+        "duration_minutes": 453
+      },
+      {
+        "date": "2026-08-27",
+        "duration_minutes": 418
+      },
+      {
+        "date": "2026-08-28",
+        "duration_minutes": 412
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00007"
+    },
+    "task_type": "Storyboard",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jeffery.wagner.4478@cg-wire.com",
+    "start_date": "2026-07-15",
+    "due_date": "2026-07-22",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-15T00:08:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-16T19:20:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-20T06:12:00",
+        "preview_path": "fixtures/th_shots/ep01/SB/caminandes_llamigos_E01_SE01_SH08.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-22T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 471
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 476
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 380
+      },
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 425
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 445
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 426
+      }
+    ],
+    "done_date": "2026-07-22T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00007"
+    },
+    "task_type": "Layout",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "christopher.davis.46082@cg-wire.com",
+    "start_date": "2026-07-22",
+    "due_date": "2026-07-29",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-22T00:17:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-23T19:46:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-27T06:21:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-29T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 266
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 585
+      },
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 396
+      },
+      {
+        "date": "2026-07-28",
+        "duration_minutes": 433
+      },
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 388
+      }
+    ],
+    "done_date": "2026-07-29T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00007"
+    },
+    "task_type": "Animation",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-07-29",
+    "due_date": "2026-08-12",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-29T00:40:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-01T14:00:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-08T12:47:00",
+        "preview_path": "fixtures/th_shots/ep01/Anim/caminandes_llamigos_E01_SE01_SH08.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-12T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 455
+      },
+      {
+        "date": "2026-07-30",
+        "duration_minutes": 435
+      },
+      {
+        "date": "2026-07-31",
+        "duration_minutes": 703
+      },
+      {
+        "date": "2026-08-03",
+        "duration_minutes": 377
+      },
+      {
+        "date": "2026-08-04",
+        "duration_minutes": 401
+      },
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-08-06",
+        "duration_minutes": 372
+      },
+      {
+        "date": "2026-08-07",
+        "duration_minutes": 647
+      },
+      {
+        "date": "2026-08-10",
+        "duration_minutes": 472
+      },
+      {
+        "date": "2026-08-11",
+        "duration_minutes": 419
+      },
+      {
+        "date": "2026-08-12",
+        "duration_minutes": 388
+      }
+    ],
+    "done_date": "2026-08-12T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00007"
+    },
+    "task_type": "Lighting",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-08-12",
+    "due_date": "2026-08-17",
+    "estimation_minutes": 2400,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-12T00:07:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-13T06:17:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-15T18:05:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH08.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-17T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-12",
+        "duration_minutes": 653
+      },
+      {
+        "date": "2026-08-13",
+        "duration_minutes": 375
+      },
+      {
+        "date": "2026-08-14",
+        "duration_minutes": 383
+      },
+      {
+        "date": "2026-08-17",
+        "duration_minutes": 240
+      }
+    ],
+    "done_date": "2026-08-17T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00007"
+    },
+    "task_type": "FX",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-08-17",
+    "due_date": "2026-08-24",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-17T00:53:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-18T19:02:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-22T07:18:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-24T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-18",
+        "duration_minutes": 296
+      },
+      {
+        "date": "2026-08-19",
+        "duration_minutes": 277
+      },
+      {
+        "date": "2026-08-20",
+        "duration_minutes": 264
+      },
+      {
+        "date": "2026-08-21",
+        "duration_minutes": 328
+      },
+      {
+        "date": "2026-08-24",
+        "duration_minutes": 463
+      }
+    ],
+    "done_date": "2026-08-24T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00007"
+    },
+    "task_type": "Rendering",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "christopher.davis.46082@cg-wire.com",
+    "start_date": "2026-08-24",
+    "due_date": "2026-08-28",
+    "estimation_minutes": 1920,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-24T00:41:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-25T01:21:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-27T01:16:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH08.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-28T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-24",
+        "duration_minutes": 381
+      },
+      {
+        "date": "2026-08-25",
+        "duration_minutes": 423
+      },
+      {
+        "date": "2026-08-26",
+        "duration_minutes": 457
+      },
+      {
+        "date": "2026-08-27",
+        "duration_minutes": 466
+      },
+      {
+        "date": "2026-08-28",
+        "duration_minutes": 580
+      },
+      {
+        "date": "2026-08-31",
+        "duration_minutes": 386
+      },
+      {
+        "date": "2026-09-01",
+        "duration_minutes": 445
+      },
+      {
+        "date": "2026-09-02",
+        "duration_minutes": 384
+      }
+    ],
+    "done_date": "2026-08-28T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00007"
+    },
+    "task_type": "Compositing",
+    "for_entity": "Shot",
+    "final_status": "Waiting For Approval",
+    "assignee_email": "angela.cohen.8331@cg-wire.com",
+    "start_date": "2026-08-28",
+    "due_date": "2026-09-04",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-28T00:09:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-29T18:16:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-09-02T07:09:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH08.png",
+        "set_as_main_preview": true
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-28",
+        "duration_minutes": 456
+      },
+      {
+        "date": "2026-08-31",
+        "duration_minutes": 705
+      },
+      {
+        "date": "2026-09-01",
+        "duration_minutes": 456
+      },
+      {
+        "date": "2026-09-02",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-09-03",
+        "duration_minutes": 393
+      },
+      {
+        "date": "2026-09-04",
+        "duration_minutes": 393
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00008"
+    },
+    "task_type": "Storyboard",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jeffery.wagner.4478@cg-wire.com",
+    "start_date": "2026-07-22",
+    "due_date": "2026-07-29",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-22T00:49:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-23T18:46:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-27T07:05:00",
+        "preview_path": "fixtures/th_shots/ep01/SB/caminandes_llamigos_E01_SE01_SH09.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-29T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 294
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 401
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 413
+      },
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 416
+      },
+      {
+        "date": "2026-07-28",
+        "duration_minutes": 402
+      },
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 624
+      }
+    ],
+    "done_date": "2026-07-29T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00008"
+    },
+    "task_type": "Layout",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "christopher.davis.46082@cg-wire.com",
+    "start_date": "2026-07-29",
+    "due_date": "2026-08-05",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-29T00:45:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-30T19:56:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-03T06:56:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-05T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 332
+      },
+      {
+        "date": "2026-07-30",
+        "duration_minutes": 710
+      },
+      {
+        "date": "2026-07-31",
+        "duration_minutes": 401
+      },
+      {
+        "date": "2026-08-03",
+        "duration_minutes": 391
+      },
+      {
+        "date": "2026-08-04",
+        "duration_minutes": 632
+      },
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 402
+      }
+    ],
+    "done_date": "2026-08-05T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00008"
+    },
+    "task_type": "Animation",
+    "for_entity": "Shot",
+    "final_status": "Waiting For Approval",
+    "assignee_email": "christine.hensley.76674@cg-wire.com",
+    "start_date": "2026-08-05",
+    "due_date": "2026-08-19",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-05T00:46:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-08T12:12:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-15T12:40:00",
+        "preview_path": "fixtures/th_shots/ep01/Anim/caminandes_llamigos_E01_SE01_SH09.png",
+        "set_as_main_preview": true
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 297
+      },
+      {
+        "date": "2026-08-06",
+        "duration_minutes": 382
+      },
+      {
+        "date": "2026-08-07",
+        "duration_minutes": 382
+      },
+      {
+        "date": "2026-08-10",
+        "duration_minutes": 392
+      },
+      {
+        "date": "2026-08-11",
+        "duration_minutes": 400
+      },
+      {
+        "date": "2026-08-12",
+        "duration_minutes": 425
+      },
+      {
+        "date": "2026-08-13",
+        "duration_minutes": 401
+      },
+      {
+        "date": "2026-08-14",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-08-17",
+        "duration_minutes": 394
+      },
+      {
+        "date": "2026-08-18",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-08-19",
+        "duration_minutes": 458
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00008"
+    },
+    "task_type": "Lighting",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "christine.hensley.76674@cg-wire.com",
+    "start_date": "2026-08-19",
+    "due_date": "2026-08-24",
+    "estimation_minutes": 2400,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-19T00:47:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-19",
+        "duration_minutes": 262
+      },
+      {
+        "date": "2026-08-20",
+        "duration_minutes": 402
+      },
+      {
+        "date": "2026-08-21",
+        "duration_minutes": 531
+      },
+      {
+        "date": "2026-08-24",
+        "duration_minutes": 534
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00008"
+    },
+    "task_type": "FX",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "charles.reid.71010@cg-wire.com",
+    "start_date": "2026-08-24",
+    "due_date": "2026-08-31",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-24T00:19:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-24",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-08-25",
+        "duration_minutes": 456
+      },
+      {
+        "date": "2026-08-26",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-08-27",
+        "duration_minutes": 463
+      },
+      {
+        "date": "2026-08-28",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-08-31",
+        "duration_minutes": 413
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00008"
+    },
+    "task_type": "Rendering",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "cassandra.roman.96647@cg-wire.com",
+    "start_date": "2026-08-31",
+    "due_date": "2026-09-04",
+    "estimation_minutes": 1920,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-31T00:49:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-31",
+        "duration_minutes": 445
+      },
+      {
+        "date": "2026-09-01",
+        "duration_minutes": 457
+      },
+      {
+        "date": "2026-09-02",
+        "duration_minutes": 401
+      },
+      {
+        "date": "2026-09-03",
+        "duration_minutes": 413
+      },
+      {
+        "date": "2026-09-04",
+        "duration_minutes": 373
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00008"
+    },
+    "task_type": "Compositing",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "richard.jones.75341@cg-wire.com",
+    "start_date": "2026-09-04",
+    "due_date": "2026-09-11",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-09-04T00:36:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-09-04",
+        "duration_minutes": 442
+      },
+      {
+        "date": "2026-09-07",
+        "duration_minutes": 678
+      },
+      {
+        "date": "2026-09-08",
+        "duration_minutes": 417
+      },
+      {
+        "date": "2026-09-09",
+        "duration_minutes": 445
+      },
+      {
+        "date": "2026-09-10",
+        "duration_minutes": 417
+      },
+      {
+        "date": "2026-09-11",
+        "duration_minutes": 423
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00009"
+    },
+    "task_type": "Storyboard",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "jeffery.wagner.4478@cg-wire.com",
+    "start_date": "2026-07-29",
+    "due_date": "2026-08-05",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-29T00:48:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-30T19:19:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-03T06:06:00",
+        "preview_path": "fixtures/th_shots/ep01/SB/caminandes_llamigos_E01_SE01_SH10.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-05T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 96
+      },
+      {
+        "date": "2026-07-30",
+        "duration_minutes": 446
+      },
+      {
+        "date": "2026-07-31",
+        "duration_minutes": 438
+      },
+      {
+        "date": "2026-08-03",
+        "duration_minutes": 448
+      },
+      {
+        "date": "2026-08-04",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 372
+      }
+    ],
+    "done_date": "2026-08-05T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00009"
+    },
+    "task_type": "Layout",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "christopher.davis.46082@cg-wire.com",
+    "start_date": "2026-08-05",
+    "due_date": "2026-08-12",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-05T00:38:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-06T18:07:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-10T06:00:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-12T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-05",
+        "duration_minutes": 318
+      },
+      {
+        "date": "2026-08-06",
+        "duration_minutes": 394
+      },
+      {
+        "date": "2026-08-07",
+        "duration_minutes": 409
+      },
+      {
+        "date": "2026-08-10",
+        "duration_minutes": 436
+      },
+      {
+        "date": "2026-08-11",
+        "duration_minutes": 386
+      },
+      {
+        "date": "2026-08-12",
+        "duration_minutes": 414
+      }
+    ],
+    "done_date": "2026-08-12T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00009"
+    },
+    "task_type": "Animation",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-08-12",
+    "due_date": "2026-08-26",
+    "estimation_minutes": 6720,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-12T00:07:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-15T12:51:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-22T12:02:00",
+        "preview_path": "fixtures/th_shots/ep01/Anim/caminandes_llamigos_E01_SE01_SH10.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-26T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-12",
+        "duration_minutes": 332
+      },
+      {
+        "date": "2026-08-13",
+        "duration_minutes": 387
+      },
+      {
+        "date": "2026-08-14",
+        "duration_minutes": 400
+      },
+      {
+        "date": "2026-08-17",
+        "duration_minutes": 428
+      },
+      {
+        "date": "2026-08-18",
+        "duration_minutes": 364
+      },
+      {
+        "date": "2026-08-19",
+        "duration_minutes": 398
+      },
+      {
+        "date": "2026-08-20",
+        "duration_minutes": 417
+      },
+      {
+        "date": "2026-08-21",
+        "duration_minutes": 377
+      },
+      {
+        "date": "2026-08-24",
+        "duration_minutes": 590
+      },
+      {
+        "date": "2026-08-25",
+        "duration_minutes": 363
+      },
+      {
+        "date": "2026-08-26",
+        "duration_minutes": 392
+      }
+    ],
+    "done_date": "2026-08-26T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00009"
+    },
+    "task_type": "Lighting",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "amy.robinson.78236@cg-wire.com",
+    "start_date": "2026-08-26",
+    "due_date": "2026-08-31",
+    "estimation_minutes": 2400,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-26T00:19:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-08-27T07:35:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-08-29T18:43:00",
+        "preview_path": "fixtures/th_shots/ep01/render/caminandes_llamigos_E01_SE01_SH10.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-08-31T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-26",
+        "duration_minutes": 464
+      },
+      {
+        "date": "2026-08-27",
+        "duration_minutes": 537
+      },
+      {
+        "date": "2026-08-28",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-08-31",
+        "duration_minutes": 380
+      }
+    ],
+    "done_date": "2026-08-31T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00009"
+    },
+    "task_type": "FX",
+    "for_entity": "Shot",
+    "final_status": "Done",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-08-31",
+    "due_date": "2026-09-07",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-08-31T00:12:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-09-01T18:22:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-09-05T07:17:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-09-07T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-08-31",
+        "duration_minutes": 672
+      },
+      {
+        "date": "2026-09-01",
+        "duration_minutes": 413
+      },
+      {
+        "date": "2026-09-02",
+        "duration_minutes": 450
+      },
+      {
+        "date": "2026-09-03",
+        "duration_minutes": 399
+      },
+      {
+        "date": "2026-09-04",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-09-07",
+        "duration_minutes": 393
+      }
+    ],
+    "done_date": "2026-09-07T00:00:00"
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00009"
+    },
+    "task_type": "Rendering",
+    "for_entity": "Shot",
+    "final_status": "Work In Progress",
+    "assignee_email": "angela.cohen.8331@cg-wire.com",
+    "start_date": "2026-09-07",
+    "due_date": "2026-09-11",
+    "estimation_minutes": 1920,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-09-07T00:20:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-09-08T01:50:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-09-07",
+        "duration_minutes": 707
+      },
+      {
+        "date": "2026-09-08",
+        "duration_minutes": 369
+      },
+      {
+        "date": "2026-09-09",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-09-10",
+        "duration_minutes": 462
+      },
+      {
+        "date": "2026-09-11",
+        "duration_minutes": 381
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "shot",
+    "entity_ref": {
+      "episode": "E00000",
+      "sequence": "SQ00000",
+      "shot": "SH00009"
+    },
+    "task_type": "Compositing",
+    "for_entity": "Shot",
+    "final_status": "Todo",
+    "assignee_email": "richard.jones.75341@cg-wire.com",
+    "start_date": "2026-09-11",
+    "due_date": "2026-09-18",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-09-11T00:54:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-09-11",
+        "duration_minutes": 297
+      },
+      {
+        "date": "2026-09-14",
+        "duration_minutes": 430
+      },
+      {
+        "date": "2026-09-15",
+        "duration_minutes": 410
+      },
+      {
+        "date": "2026-09-16",
+        "duration_minutes": 432
+      },
+      {
+        "date": "2026-09-17",
+        "duration_minutes": 604
+      },
+      {
+        "date": "2026-09-18",
+        "duration_minutes": 480
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Lama"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Waiting For Approval",
+    "assignee_email": "amy.robinson.78236@cg-wire.com",
+    "start_date": "2026-05-27",
+    "due_date": "2026-06-03",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-05-27T00:53:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-05-28T18:43:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-01T07:31:00",
+        "preview_path": "fixtures/girafo.png",
+        "set_as_main_preview": true
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-05-27",
+        "duration_minutes": 314
+      },
+      {
+        "date": "2026-05-28",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-05-29",
+        "duration_minutes": 315
+      },
+      {
+        "date": "2026-06-01",
+        "duration_minutes": 240
+      },
+      {
+        "date": "2026-06-02",
+        "duration_minutes": 329
+      },
+      {
+        "date": "2026-06-03",
+        "duration_minutes": 285
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Lama"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-06-03",
+    "due_date": "2026-06-13",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-03T00:35:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-04",
+        "duration_minutes": 311
+      },
+      {
+        "date": "2026-06-05",
+        "duration_minutes": 251
+      },
+      {
+        "date": "2026-06-08",
+        "duration_minutes": 282
+      },
+      {
+        "date": "2026-06-09",
+        "duration_minutes": 245
+      },
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 163
+      },
+      {
+        "date": "2026-06-11",
+        "duration_minutes": 379
+      },
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 534
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Lama"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-06-13",
+    "due_date": "2026-06-20",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-13T00:08:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 471
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 448
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 387
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Lama"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-06-20",
+    "due_date": "2026-06-27",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-20T00:41:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 193
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 273
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 4
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 335
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Oti"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "jeffery.wagner.4478@cg-wire.com",
+    "start_date": "2026-05-30",
+    "due_date": "2026-06-06",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-05-30T00:49:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-05-31T19:09:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-04T07:46:00",
+        "preview_path": "fixtures/oti.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-06T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-01",
+        "duration_minutes": 375
+      },
+      {
+        "date": "2026-06-02",
+        "duration_minutes": 463
+      },
+      {
+        "date": "2026-06-03",
+        "duration_minutes": 405
+      },
+      {
+        "date": "2026-06-04",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-05",
+        "duration_minutes": 455
+      }
+    ],
+    "done_date": "2026-06-06T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Oti"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-06-06",
+    "due_date": "2026-06-16",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-06T00:28:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-08T12:29:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-13T13:08:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-16T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-08",
+        "duration_minutes": 446
+      },
+      {
+        "date": "2026-06-09",
+        "duration_minutes": 448
+      },
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 429
+      },
+      {
+        "date": "2026-06-11",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 369
+      },
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 240
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 360
+      }
+    ],
+    "done_date": "2026-06-16T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Oti"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "christopher.davis.46082@cg-wire.com",
+    "start_date": "2026-06-16",
+    "due_date": "2026-06-23",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-16T00:38:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-17T18:17:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-21T07:51:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-23T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 314
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 144
+      },
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 270
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 308
+      }
+    ],
+    "done_date": "2026-06-23T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Oti"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Waiting For Approval",
+    "assignee_email": "christine.hensley.76674@cg-wire.com",
+    "start_date": "2026-06-23",
+    "due_date": "2026-06-30",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-23T00:14:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-24T19:44:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-28T06:57:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 442
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 466
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 422
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 388
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 360
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Pingoo"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-06-02",
+    "due_date": "2026-06-09",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-02T00:33:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-03T18:54:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-07T06:14:00",
+        "preview_path": "fixtures/pingoo.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-09T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-02",
+        "duration_minutes": 327
+      },
+      {
+        "date": "2026-06-11",
+        "duration_minutes": 341
+      },
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 186
+      },
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 420
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 360
+      }
+    ],
+    "done_date": "2026-06-09T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Pingoo"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "jason.gallagher.14396@cg-wire.com",
+    "start_date": "2026-06-09",
+    "due_date": "2026-06-19",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-09T00:23:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-11T12:08:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-16T13:07:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-19T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-09",
+        "duration_minutes": 350
+      },
+      {
+        "date": "2026-06-10",
+        "duration_minutes": 293
+      },
+      {
+        "date": "2026-06-11",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 449
+      },
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 384
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 381
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 457
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 420
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 396
+      }
+    ],
+    "done_date": "2026-06-19T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Pingoo"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Retake",
+    "assignee_email": "christine.hensley.76674@cg-wire.com",
+    "start_date": "2026-06-19",
+    "due_date": "2026-06-26",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-19T00:21:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-20T18:17:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-24T06:05:00"
+      },
+      {
+        "status": "Retake",
+        "text": "Changes requested",
+        "created_at": "2026-06-24T23:10:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 609
+      },
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 377
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 278
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 240
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 254
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 298
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Characters",
+      "asset": "Pingoo"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-06-26",
+    "due_date": "2026-07-03",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-26T00:56:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 304
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 40
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 343
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 342
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Mine"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Work In Progress",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-06-05",
+    "due_date": "2026-06-12",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-05T00:47:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-06T18:56:00"
+      }
+    ],
+    "timesheets": [],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Mine"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "richard.jones.75341@cg-wire.com",
+    "start_date": "2026-06-12",
+    "due_date": "2026-06-22",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-12T00:28:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 443
+      },
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 476
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 418
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 436
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 445
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 419
+      },
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 404
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Mine"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "francisco.kelly.88841@cg-wire.com",
+    "start_date": "2026-06-22",
+    "due_date": "2026-06-29",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-22T00:40:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 449
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 441
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 367
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 442
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 681
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Mine"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-06-29",
+    "due_date": "2026-07-06",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-29T00:09:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 1
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 275
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 343
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 263
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Pool"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-06-08",
+    "due_date": "2026-06-15",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-08T00:16:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-09T19:39:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-13T06:33:00",
+        "preview_path": "fixtures/pool.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-15T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 300
+      }
+    ],
+    "done_date": "2026-06-15T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Pool"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "jason.gallagher.14396@cg-wire.com",
+    "start_date": "2026-06-15",
+    "due_date": "2026-06-25",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-15T00:45:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-17T13:58:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-22T13:29:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-25T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 336
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 339
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 263
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 300
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 324
+      },
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 479
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 414
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 285
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 278
+      }
+    ],
+    "done_date": "2026-06-25T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Pool"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "angela.cohen.8331@cg-wire.com",
+    "start_date": "2026-06-25",
+    "due_date": "2026-07-02",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-25T00:45:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-26T19:32:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-30T07:01:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-02T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 413
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 386
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 459
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 476
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 611
+      }
+    ],
+    "done_date": "2026-07-02T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Pool"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Retake",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-07-02",
+    "due_date": "2026-07-09",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-02T00:27:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-03T19:04:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-07T07:56:00"
+      },
+      {
+        "status": "Retake",
+        "text": "Changes requested",
+        "created_at": "2026-07-07T23:43:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 328
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Railroad"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Waiting For Approval",
+    "assignee_email": "amy.robinson.78236@cg-wire.com",
+    "start_date": "2026-06-11",
+    "due_date": "2026-06-18",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-11T00:34:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-12T18:11:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-16T07:04:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-11",
+        "duration_minutes": 392
+      },
+      {
+        "date": "2026-06-12",
+        "duration_minutes": 476
+      },
+      {
+        "date": "2026-06-15",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 372
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 272
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 334
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Railroad"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-06-18",
+    "due_date": "2026-06-28",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-18T00:36:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 272
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 333
+      },
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 448
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 376
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 521
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 424
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 388
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Railroad"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "christine.hensley.76674@cg-wire.com",
+    "start_date": "2026-06-28",
+    "due_date": "2026-07-05",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-28T00:10:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 332
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 393
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 383
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 444
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Railroad"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-07-05",
+    "due_date": "2026-07-12",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-05T00:15:00"
+      }
+    ],
+    "timesheets": [],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Oil Machine"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-06-14",
+    "due_date": "2026-06-21",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-14T00:12:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-15T19:37:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-19T06:20:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-21T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-16",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-17",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-06-18",
+        "duration_minutes": 470
+      },
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 478
+      }
+    ],
+    "done_date": "2026-06-21T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Oil Machine"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-06-21",
+    "due_date": "2026-07-01",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-21T00:27:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-23T12:17:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-28T13:52:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-01T00:00:00"
+      }
+    ],
+    "timesheets": [],
+    "done_date": "2026-07-01T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Oil Machine"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "charles.reid.71010@cg-wire.com",
+    "start_date": "2026-07-01",
+    "due_date": "2026-07-08",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-01T00:08:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-02T18:12:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-06T06:50:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-08T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 432
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 423
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 410
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 458
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 445
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 370
+      }
+    ],
+    "done_date": "2026-07-08T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Environment",
+      "asset": "Oil Machine"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Work In Progress",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-07-08",
+    "due_date": "2026-07-15",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-08T00:39:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-09T18:40:00"
+      }
+    ],
+    "timesheets": [],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "FX",
+      "asset": "Smoke"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "amy.robinson.78236@cg-wire.com",
+    "start_date": "2026-06-17",
+    "due_date": "2026-06-24",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-17T00:46:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-18T19:51:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-22T07:28:00",
+        "preview_path": "fixtures/smoke.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-24T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-19",
+        "duration_minutes": 312
+      },
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 240
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 359
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 277
+      }
+    ],
+    "done_date": "2026-06-24T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "FX",
+      "asset": "Smoke"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Work In Progress",
+    "assignee_email": "francisco.kelly.88841@cg-wire.com",
+    "start_date": "2026-06-24",
+    "due_date": "2026-07-04",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-24T00:01:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-26T12:56:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 279
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 353
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 278
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 39
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 469
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 456
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 689
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 468
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "FX",
+      "asset": "Smoke"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "cassandra.roman.96647@cg-wire.com",
+    "start_date": "2026-07-04",
+    "due_date": "2026-07-11",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-04T00:30:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 240
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 95
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 354
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 367
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 360
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "FX",
+      "asset": "Smoke"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-07-11",
+    "due_date": "2026-07-18",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-11T00:30:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 367
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 370
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 292
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 290
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 260
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "FX",
+      "asset": "Wind"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-06-20",
+    "due_date": "2026-06-27",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-20T00:07:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-21T19:13:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-25T07:26:00",
+        "preview_path": "fixtures/wind.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-27T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-22",
+        "duration_minutes": 453
+      },
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 414
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 45
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 240
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 292
+      }
+    ],
+    "done_date": "2026-06-27T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "FX",
+      "asset": "Wind"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Retake",
+    "assignee_email": "richard.jones.75341@cg-wire.com",
+    "start_date": "2026-06-27",
+    "due_date": "2026-07-07",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-27T00:44:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-29T12:34:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-04T12:17:00"
+      },
+      {
+        "status": "Retake",
+        "text": "Changes requested",
+        "created_at": "2026-07-05T12:06:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 389
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 431
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 388
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 395
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 455
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 434
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 467
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "FX",
+      "asset": "Wind"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "francisco.kelly.88841@cg-wire.com",
+    "start_date": "2026-07-07",
+    "due_date": "2026-07-14",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-07T00:10:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 291
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 480
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "FX",
+      "asset": "Wind"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "james.jones.87673@cg-wire.com",
+    "start_date": "2026-07-14",
+    "due_date": "2026-07-21",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-14T00:02:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 328
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 311
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Berry"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "jeffery.wagner.4478@cg-wire.com",
+    "start_date": "2026-06-23",
+    "due_date": "2026-06-30",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-23T00:41:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-24T19:09:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-06-28T07:07:00",
+        "preview_path": "fixtures/berry.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-06-30T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-23",
+        "duration_minutes": 611
+      },
+      {
+        "date": "2026-06-24",
+        "duration_minutes": 445
+      },
+      {
+        "date": "2026-06-25",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 452
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 427
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 397
+      }
+    ],
+    "done_date": "2026-06-30T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Berry"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Work In Progress",
+    "assignee_email": "richard.jones.75341@cg-wire.com",
+    "start_date": "2026-06-30",
+    "due_date": "2026-07-10",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-30T00:05:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-02T12:51:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 289
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 332
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 325
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 265
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 286
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 253
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 392
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 479
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 374
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Berry"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "joseph.zuniga.85939@cg-wire.com",
+    "start_date": "2026-07-10",
+    "due_date": "2026-07-17",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-10T00:59:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 424
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 418
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 416
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 455
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 417
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 457
+      },
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 396
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 425
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Berry"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-07-17",
+    "due_date": "2026-07-24",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-17T00:48:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 314
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 262
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 350
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 280
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Flower"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "amy.robinson.78236@cg-wire.com",
+    "start_date": "2026-06-26",
+    "due_date": "2026-07-03",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-26T00:28:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-27T18:14:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-01T07:27:00",
+        "preview_path": "fixtures/flower.png",
+        "set_as_main_preview": true
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-03T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-26",
+        "duration_minutes": 457
+      },
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 441
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 654
+      },
+      {
+        "date": "2026-07-01",
+        "duration_minutes": 461
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 360
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 460
+      }
+    ],
+    "done_date": "2026-07-03T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Flower"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Waiting For Approval",
+    "assignee_email": "charles.reid.71010@cg-wire.com",
+    "start_date": "2026-07-03",
+    "due_date": "2026-07-13",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-03T00:47:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-05T12:27:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-10T13:14:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 310
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 262
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 275
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 350
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 423
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 413
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 79
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Flower"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-07-13",
+    "due_date": "2026-07-20",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-13T00:55:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 406
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 416
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 387
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 425
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 379
+      },
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 369
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 453
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 392
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 480
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Flower"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-07-20",
+    "due_date": "2026-07-27",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-20T00:24:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 308
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Mine Cart"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Done",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-06-29",
+    "due_date": "2026-07-06",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-06-29T00:02:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-06-30T18:57:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-04T07:16:00"
+      },
+      {
+        "status": "Done",
+        "text": "Approved",
+        "created_at": "2026-07-06T00:00:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-06-29",
+        "duration_minutes": 317
+      },
+      {
+        "date": "2026-06-30",
+        "duration_minutes": 271
+      },
+      {
+        "date": "2026-07-02",
+        "duration_minutes": 323
+      },
+      {
+        "date": "2026-07-03",
+        "duration_minutes": 21
+      },
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 15
+      }
+    ],
+    "done_date": "2026-07-06T00:00:00"
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Mine Cart"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Work In Progress",
+    "assignee_email": "jason.gallagher.14396@cg-wire.com",
+    "start_date": "2026-07-06",
+    "due_date": "2026-07-16",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-06T00:17:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-08T12:07:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-06",
+        "duration_minutes": 422
+      },
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 447
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 311
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 299
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 291
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 312
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 287
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 360
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Mine Cart"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-07-16",
+    "due_date": "2026-07-23",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-16T00:24:00"
+      }
+    ],
+    "timesheets": [],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Mine Cart"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "christine.hensley.76674@cg-wire.com",
+    "start_date": "2026-07-23",
+    "due_date": "2026-07-30",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-23T00:41:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 350
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 269
+      },
+      {
+        "date": "2026-07-27",
+        "duration_minutes": 265
+      },
+      {
+        "date": "2026-07-28",
+        "duration_minutes": 307
+      },
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 254
+      },
+      {
+        "date": "2026-07-30",
+        "duration_minutes": 360
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Train"
+    },
+    "task_type": "Concept",
+    "for_entity": "Asset",
+    "final_status": "Retake",
+    "assignee_email": "anna.baldwin.92924@cg-wire.com",
+    "start_date": "2026-07-02",
+    "due_date": "2026-07-09",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-02T00:07:00"
+      },
+      {
+        "status": "Work In Progress",
+        "text": "Started work",
+        "created_at": "2026-07-03T19:35:00"
+      },
+      {
+        "status": "Waiting For Approval",
+        "text": "Ready for approval",
+        "created_at": "2026-07-07T07:36:00"
+      },
+      {
+        "status": "Retake",
+        "text": "Changes requested",
+        "created_at": "2026-07-07T23:18:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-07",
+        "duration_minutes": 286
+      },
+      {
+        "date": "2026-07-08",
+        "duration_minutes": 243
+      },
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 370
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 558
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 314
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Train"
+    },
+    "task_type": "Modeling",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "richard.jones.75341@cg-wire.com",
+    "start_date": "2026-07-09",
+    "due_date": "2026-07-19",
+    "estimation_minutes": 4800,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-09T00:53:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-09",
+        "duration_minutes": 241
+      },
+      {
+        "date": "2026-07-10",
+        "duration_minutes": 346
+      },
+      {
+        "date": "2026-07-13",
+        "duration_minutes": 383
+      },
+      {
+        "date": "2026-07-14",
+        "duration_minutes": 453
+      },
+      {
+        "date": "2026-07-15",
+        "duration_minutes": 373
+      },
+      {
+        "date": "2026-07-16",
+        "duration_minutes": 694
+      },
+      {
+        "date": "2026-07-17",
+        "duration_minutes": 416
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Train"
+    },
+    "task_type": "Shading",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "cassandra.roman.96647@cg-wire.com",
+    "start_date": "2026-07-19",
+    "due_date": "2026-07-26",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-19T00:24:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-20",
+        "duration_minutes": 375
+      },
+      {
+        "date": "2026-07-21",
+        "duration_minutes": 446
+      },
+      {
+        "date": "2026-07-22",
+        "duration_minutes": 413
+      },
+      {
+        "date": "2026-07-23",
+        "duration_minutes": 480
+      },
+      {
+        "date": "2026-07-24",
+        "duration_minutes": 440
+      }
+    ],
+    "done_date": null
+  },
+  {
+    "entity_type": "asset",
+    "entity_ref": {
+      "asset_type": "Props",
+      "asset": "Train"
+    },
+    "task_type": "Rigging",
+    "for_entity": "Asset",
+    "final_status": "Todo",
+    "assignee_email": "jeremy.roberts.11458@cg-wire.com",
+    "start_date": "2026-07-26",
+    "due_date": "2026-08-02",
+    "estimation_minutes": 3360,
+    "comments": [
+      {
+        "status": "Todo",
+        "text": "Task created",
+        "created_at": "2026-07-26T00:50:00"
+      }
+    ],
+    "timesheets": [
+      {
+        "date": "2026-07-28",
+        "duration_minutes": 306
+      },
+      {
+        "date": "2026-07-29",
+        "duration_minutes": 266
+      },
+      {
+        "date": "2026-07-30",
+        "duration_minutes": 390
+      },
+      {
+        "date": "2026-07-31",
+        "duration_minutes": 383
+      }
+    ],
+    "done_date": null
+  }
+]

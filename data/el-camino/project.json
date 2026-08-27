@@ -1,7 +1,8 @@
 {
-  "name": "Allison Hill",
+  "name": "El Camino",
   "production_type": "tvshow",
-  "start_date": "2026-05-24",
+  "start_date": "2026-05-27",
+  "preview_path": "fixtures/girafo.png",
   "budget": {
     "name": "Production Budget",
     "description": "Labor, hardware, and license costs.",

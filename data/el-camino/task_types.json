@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Script",
+    "color": "#8D6E63",
+    "for_entity": "Episode",
+    "department": "Concept",
+    "priority": 1
+  },
+  {
+    "name": "Voice Over",
+    "color": "#7986CB",
+    "for_entity": "Episode",
+    "department": null,
+    "priority": 2
+  },
+  {
+    "name": "Delivery",
+    "color": "#4DB6AC",
+    "for_entity": "Episode",
+    "department": null,
+    "priority": 3
+  },
+  {
+    "name": "Previz",
+    "color": "#9CCC65",
+    "for_entity": "Sequence",
+    "department": "Layout",
+    "priority": 1
+  },
+  {
+    "name": "Editing",
+    "color": "#FFB300",
+    "for_entity": "Sequence",
+    "department": null,
+    "priority": 2
+  },
+  {
+    "name": "Color Grading",
+    "color": "#EC407A",
+    "for_entity": "Sequence",
+    "department": "Compositing",
+    "priority": 3
+  },
+  {
+    "name": "Storyboard",
+    "color": "#43A047",
+    "for_entity": "Shot",
+    "department": "Concept",
+    "priority": 1
+  },
+  {
+    "name": "Layout",
+    "color": "#00B2B2",
+    "for_entity": "Shot",
+    "department": "Layout",
+    "priority": 2
+  },
+  {
+    "name": "Animation",
+    "color": "#5F4B8B",
+    "for_entity": "Shot",
+    "department": "Animation",
+    "priority": 3
+  },
+  {
+    "name": "Lighting",
+    "color": "#FDD835",
+    "for_entity": "Shot",
+    "department": null,
+    "priority": 4
+  },
+  {
+    "name": "FX",
+    "color": "#F06292",
+    "for_entity": "Shot",
+    "department": "FX",
+    "priority": 5
+  },
+  {
+    "name": "Rendering",
+    "color": "#795548",
+    "for_entity": "Shot",
+    "department": null,
+    "priority": 6
+  },
+  {
+    "name": "Compositing",
+    "color": "#3949AB",
+    "for_entity": "Shot",
+    "department": "Compositing",
+    "priority": 7
+  },
+  {
+    "name": "Concept",
+    "color": "#26A69A",
+    "for_entity": "Asset",
+    "department": "Concept",
+    "priority": 1
+  },
+  {
+    "name": "Modeling",
+    "color": "#5C6BC0",
+    "for_entity": "Asset",
+    "department": null,
+    "priority": 2
+  },
+  {
+    "name": "Shading",
+    "color": "#AB47BC",
+    "for_entity": "Asset",
+    "department": null,
+    "priority": 3
+  },
+  {
+    "name": "Rigging",
+    "color": "#EF5350",
+    "for_entity": "Asset",
+    "department": "Animation",
+    "priority": 4
+  }
+]

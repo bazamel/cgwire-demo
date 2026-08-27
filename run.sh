@@ -1,2 +1,2 @@
-cd /home/bazamel/clients/cgwire/kitsu-docker/;
+cd /home/bazamel/clients/cgwire/docker/;
 ./run.sh

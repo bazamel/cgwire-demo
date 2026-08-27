@@ -4,10 +4,10 @@ live Kitsu/Zou instance via gazu.
 
 Every entity is looked up by its NATURAL KEY before being created
 (email for persons, name for projects/episodes/sequences/shots/assets/
-departments/task-types/statuses, a compound path for tasks). Nothing here
-ever tries to force a UUID — Zou doesn't allow that over the API (its CRUD
-layer strips `id` from every creation payload; see generate_fixtures.py's
-docstring for how we confirmed that). Instead:
+departments/statuses, (name, for_entity) for task types, a compound path
+for tasks). Nothing here ever tries to force a UUID — Zou doesn't allow
+that over the API (its CRUD layer strips `id` from every creation payload;
+see generate_fixtures.py's docstring for how we confirmed that). Instead:
 
     reset DB → run this script against the same JSON → identical studio,
     same names, same structure, same comments/timesheets — new UUIDs.
@@ -15,12 +15,35 @@ docstring for how we confirmed that). Instead:
 That's what "static fixtures" means here: static *content*, resolved to
 live UUIDs fresh on every load.
 
+── Pictures ────────────────────────────────────────────────────────────────
+Shots, assets, episodes and sequences all get their thumbnail the same way:
+a task publishes a preview file and flags it as the main preview, which Zou
+promotes to the entity's thumbnail. Nothing extra to do here — it falls out
+of the comment loop in _load_task().
+
+The project image is the exception. A project has no tasks, so there is no
+preview file to promote; project.json carries a `preview_path` and this
+loader uploads it straight onto the project record via Zou's thumbnail
+endpoint (the same endpoint gazu.person.set_avatar uses for persons —
+there is no gazu wrapper for projects, so we call gazu.client.upload).
+
+── Task types ──────────────────────────────────────────────────────────────
+Task types are the one studio-level record this loader DOES create, via
+gazu.task.new_task_type(name, color, for_entity), because the fixtures now
+cover four entity types (Shot, Asset, Sequence, Episode) and a stock Zou
+instance won't have sequence/episode pipelines seeded. They are created up
+front, single-threaded, from task_types.json — never from inside the task
+thread pool, so two workers can't race to create the same type.
+Departments and task statuses are still assumed pre-seeded and are only
+looked up.
+
 This script is NOT non-destructive: it creates real records. It IS
 idempotent — re-running it against a database that already has a given
-production won't duplicate persons/projects/shots/etc., because everything
-is looked up by name/email first. Tasks are looked up by
+production won't duplicate persons/projects/shots/task-types/etc., because
+everything is looked up by name/email first. Tasks are looked up by
 (entity, task_type) and skipped if already present, so comments/timesheets
-are not re-applied on a second run against the same DB.
+are not re-applied on a second run against the same DB. The project image
+is skipped too if the project already has one.
 """
 
 import argparse
@@ -45,6 +68,14 @@ WITH_AVATARS = True
 AVATAR_POOL_SIZE = 15
 AVATAR_API_URL = "https://i.pravatar.cc/300"
 
+# entity type in the fixtures → Zou's `for_entity` value on a task type
+FOR_ENTITY = {
+    "episode": "Episode",
+    "sequence": "Sequence",
+    "shot": "Shot",
+    "asset": "Asset",
+}
+
 # ── Thread-local Kitsu clients (mirrors the original script) ────────────────
 _local = threading.local()
 
@@ -56,6 +87,27 @@ def client():
         gazu.log_in(LOGIN, PASSWORD, client=c)
         _local.client = c
     return c
+
+
+# ── Pictures uploaded directly onto a record ────────────────────────────────
+def _upload_thumbnail(route: str, record: dict, file_path: str | None) -> bool:
+    """Push a picture straight onto a record via Zou's thumbnail endpoint.
+    gazu.person.set_avatar is this same call with route="persons"; there is
+    no gazu wrapper for projects, so we go through gazu.client.upload.
+
+    Never fatal: a missing file or a moved endpoint prints a warning and the
+    load continues — the picture is cosmetic, the studio data is not."""
+    if not file_path:
+        return False
+    if not os.path.exists(file_path):
+        print(f"Image '{file_path}' not found — skipping.")
+        return False
+    try:
+        gazu.client.upload(f"pictures/thumbnails/{route}/{record['id']}", file_path)
+        return True
+    except Exception as exc:
+        print(f"Could not set image for {record.get('name', record['id'])}: {exc}")
+        return False
 
 
 # ── Avatar pool (cosmetic only — not part of the static fixture content) ────
@@ -93,7 +145,7 @@ class Registry:
     def __init__(self):
         self.persons_by_email: dict[str, dict] = {}
         self.departments_by_name: dict[str, dict] = {}
-        self.task_types_by_name: dict[str, dict] = {}
+        self.task_types_by_key: dict[tuple, dict] = {}   # (name, for_entity)
         self.task_statuses_by_name: dict[str, dict] = {}
         self.asset_types_by_name: dict[str, dict] = {}
         self.projects_by_name: dict[str, dict] = {}
@@ -140,15 +192,62 @@ def ensure_department(name: str) -> dict:
     return registry.departments_by_name[name]
 
 
-def ensure_task_type(name: str) -> dict:
-    if name not in registry.task_types_by_name:
-        registry.task_types_by_name[name] = gazu.task.get_task_type_by_name(name)
-    return registry.task_types_by_name[name]
+def _task_type_key(name: str, for_entity: str | None) -> tuple:
+    # Zou stores for_entity as "Shot" / "Asset" / "Sequence" / "Episode";
+    # normalise so a fixture value and a server value always collide.
+    return (name, str(for_entity or "Asset").strip().capitalize())
+
+
+def load_task_types(task_types_data: list[dict]):
+    """Find-or-create every task type in task_types.json, single-threaded,
+    BEFORE any task is created. Existing types (matched on name +
+    for_entity) are reused as-is: colors and priorities of a type that
+    already exists are left alone."""
+    for task_type in gazu.task.all_task_types():
+        key = _task_type_key(task_type["name"], task_type.get("for_entity"))
+        registry.task_types_by_key[key] = task_type
+
+    created = 0
+    for entry in task_types_data:
+        key = _task_type_key(entry["name"], entry["for_entity"])
+        if key in registry.task_types_by_key:
+            continue
+        registry.task_types_by_key[key] = gazu.task.new_task_type(
+            entry["name"],
+            color=entry.get("color", "#000000"),
+            for_entity=entry["for_entity"],
+        )
+        created += 1
+    print(f"Task types: {len(task_types_data)} in fixtures, {created} created.")
+
+
+def ensure_task_type(name: str, for_entity: str) -> dict:
+    key = _task_type_key(name, for_entity)
+    task_type = registry.task_types_by_key.get(key)
+    if task_type is None:
+        raise RuntimeError(
+            f"Task type '{name}' ({for_entity}) was not primed — it is "
+            "missing from task_types.json."
+        )
+    return task_type
+
+
+def load_task_statuses(tasks_data: list[dict]):
+    """Statuses are pre-seeded in Zou; resolve every status the fixtures
+    reference up front so the task workers only ever read the cache."""
+    for status in gazu.task.all_task_statuses():
+        registry.task_statuses_by_name[status["name"]] = status
+
+    needed = {c["status"] for task in tasks_data for c in task["comments"]}
+    missing = sorted(needed - set(registry.task_statuses_by_name))
+    if missing:
+        raise RuntimeError(
+            f"Task statuses missing from this Zou instance: {', '.join(missing)}. "
+            "Statuses are not created by this loader — seed them first."
+        )
 
 
 def ensure_task_status(name: str) -> dict:
-    if name not in registry.task_statuses_by_name:
-        registry.task_statuses_by_name[name] = gazu.task.get_task_status_by_name(name)
     return registry.task_statuses_by_name[name]
 
 
@@ -184,7 +283,7 @@ def _ensure_person(entry: dict) -> dict:
             entry["phone"],
             entry["role"],
             "",
-            [department] if department else None,
+            [department] if department else [],
             PASSWORD,
             contract_type=entry["contract_type"],
         )
@@ -209,15 +308,25 @@ def _ensure_person(entry: dict) -> dict:
 # ── Structure: project / episodes / sequences / shots / assets ─────────────
 def load_project(project_data: dict) -> dict:
     name = project_data["name"]
-    existing = gazu.project.get_project_by_name(name)
-    if existing:
-        registry.projects_by_name[name] = existing
-        return existing
-    project = gazu.project.new_project(name, production_type=project_data["production_type"])
+    project = gazu.project.get_project_by_name(name)
+    if project is None:
+        project = gazu.project.new_project(name, production_type=project_data["production_type"])
     registry.projects_by_name[name] = project
+
+    # The project picture can't come from a preview file the way shot/asset/
+    # sequence/episode thumbnails do — a project has no tasks. Skipped when
+    # the project already has one, so a re-run doesn't re-upload it.
+    if not project.get("has_avatar") and _upload_thumbnail(
+        "projects", project, project_data.get("preview_path")
+    ):
+        project["has_avatar"] = True
+
     return project
 
 
+# Episodes and sequences need nothing special here: their thumbnails arrive
+# with the first task of their pipeline, via add_preview + set_main_preview
+# in _load_task(), exactly like shot and asset thumbnails do.
 def load_episodes(project: dict, episodes_data: list[dict]):
     for entry in episodes_data:
         key = (project["id"], entry["name"])
@@ -258,14 +367,26 @@ def load_assets(project: dict, assets_data: list[dict]):
 # ── Tasks: schedule, status cascade replay, comments, previews, timesheets ──
 def _resolve_entity(project: dict, task_entry: dict) -> dict:
     ref = task_entry["entity_ref"]
-    if task_entry["entity_type"] == "shot":
-        return registry.shots_by_key[(project["id"], ref["episode"], ref["sequence"], ref["shot"])]
-    return registry.assets_by_key[(project["id"], ref["asset_type"], ref["asset"])]
+    entity_type = task_entry["entity_type"]
+
+    if entity_type == "shot":
+        return registry.shots_by_key[
+            (project["id"], ref["episode"], ref["sequence"], ref["shot"])
+        ]
+    if entity_type == "sequence":
+        return registry.sequences_by_key[(project["id"], ref["episode"], ref["sequence"])]
+    if entity_type == "episode":
+        return registry.episodes_by_key[(project["id"], ref["episode"])]
+    if entity_type == "asset":
+        return registry.assets_by_key[(project["id"], ref["asset_type"], ref["asset"])]
+
+    raise RuntimeError(f"Unknown entity_type '{entity_type}' in tasks.json")
 
 
 def _load_task(project: dict, task_entry: dict, c):
     entity = _resolve_entity(project, task_entry)
-    task_type = ensure_task_type(task_entry["task_type"])
+    for_entity = task_entry.get("for_entity") or FOR_ENTITY[task_entry["entity_type"]]
+    task_type = ensure_task_type(task_entry["task_type"], for_entity)
 
     existing = gazu.task.get_task_by_entity(entity, task_type, client=c)
     if existing:
@@ -273,6 +394,12 @@ def _load_task(project: dict, task_entry: dict, c):
 
     artist = registry.persons_by_email[task_entry["assignee_email"]]
 
+    # new_task is kept over create_entity_tasks(entity, task_types) because it
+    # takes assignees in the same call and we need the task record back to set
+    # dates on it. If you ever want the whole pipeline stubbed out on an entity
+    # in one request, swap in:
+    #     gazu.task.create_entity_tasks(entity, task_types_for_this_entity)
+    # and then assign/update each returned task.
     task = gazu.task.new_task(entity, task_type, assignees=[artist["id"]], client=c)
     task["start_date"] = task_entry["start_date"]
     task["real_start_date"] = task_entry["start_date"]
@@ -292,6 +419,9 @@ def _load_task(project: dict, task_entry: dict, c):
         comment["updated_at"] = comment_entry["created_at"]
         gazu.task.update_comment(comment, client=c)
 
+        # This is where thumbnails come from for shots, assets, sequences and
+        # episodes alike: set_main_preview promotes the preview file to the
+        # entity's thumbnail.
         preview_path = comment_entry.get("preview_path")
         if preview_path:
             preview_file = gazu.task.add_preview(task, comment, preview_path, client=c)
@@ -299,8 +429,9 @@ def _load_task(project: dict, task_entry: dict, c):
                 gazu.task.set_main_preview(preview_file, client=c)
 
     if task_entry.get("done_date"):
-        task["done_date"] = task_entry["done_date"]
-        gazu.task.update_task(task, client=c)
+        gazu.task.update_task(
+            {"id": task["id"], "done_date": task_entry["done_date"]}, client=c
+        )
 
     for entry in task_entry["timesheets"]:
         gazu.task.set_time_spent(task, artist, entry["date"], entry["duration_minutes"], client=c)
@@ -381,6 +512,9 @@ def load_production_folder(folder: Path):
     load_assets(project, read("assets"))
 
     tasks_data = read("tasks")
+    load_task_types(read("task_types"))
+    load_task_statuses(tasks_data)
+
     print(f"Loading {len(tasks_data)} tasks on {WORKERS} threads…")
     load_tasks(project, tasks_data)
 

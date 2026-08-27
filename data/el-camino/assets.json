@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Lama",
+    "asset_type": "Characters",
+    "preview_path": "fixtures/girafo.png"
+  },
+  {
+    "name": "Oti",
+    "asset_type": "Characters",
+    "preview_path": "fixtures/oti.png"
+  },
+  {
+    "name": "Pingoo",
+    "asset_type": "Characters",
+    "preview_path": "fixtures/pingoo.png"
+  },
+  {
+    "name": "Mine",
+    "asset_type": "Environment",
+    "preview_path": "fixtures/mine.png"
+  },
+  {
+    "name": "Pool",
+    "asset_type": "Environment",
+    "preview_path": "fixtures/pool.png"
+  },
+  {
+    "name": "Railroad",
+    "asset_type": "Environment",
+    "preview_path": null
+  },
+  {
+    "name": "Oil Machine",
+    "asset_type": "Environment",
+    "preview_path": null
+  },
+  {
+    "name": "Smoke",
+    "asset_type": "FX",
+    "preview_path": "fixtures/smoke.png"
+  },
+  {
+    "name": "Wind",
+    "asset_type": "FX",
+    "preview_path": "fixtures/wind.png"
+  },
+  {
+    "name": "Berry",
+    "asset_type": "Props",
+    "preview_path": "fixtures/berry.png"
+  },
+  {
+    "name": "Flower",
+    "asset_type": "Props",
+    "preview_path": "fixtures/flower.png"
+  },
+  {
+    "name": "Mine Cart",
+    "asset_type": "Props",
+    "preview_path": null
+  },
+  {
+    "name": "Train",
+    "asset_type": "Props",
+    "preview_path": null
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "SH00000",
+    "episode": "E00000",
+    "sequence": "SQ00000",
+    "nb_frames": 55
+  },
+  {
+    "name": "SH00001",
+    "episode": "E00000",
+    "sequence": "SQ00000",
+    "nb_frames": 51
+  },
+  {
+    "name": "SH00002",
+    "episode": "E00000",
+    "sequence": "SQ00000",
+    "nb_frames": 48
+  },
+  {
+    "name": "SH00003",
+    "episode": "E00000",
+    "sequence": "SQ00000",
+    "nb_frames": 37
+  },
+  {
+    "name": "SH00004",
+    "episode": "E00000",
+    "sequence": "SQ00000",
+    "nb_frames": 33
+  },
+  {
+    "name": "SH00005",
+    "episode": "E00000",
+    "sequence": "SQ00000",
+    "nb_frames": 89
+  },
+  {
+    "name": "SH00006",
+    "episode": "E00000",
+    "sequence": "SQ00000",
+    "nb_frames": 31
+  },
+  {
+    "name": "SH00007",
+    "episode": "E00000",
+    "sequence": "SQ00000",
+    "nb_frames": 74
+  },
+  {
+    "name": "SH00008",
+    "episode": "E00000",
+    "sequence": "SQ00000",
+    "nb_frames": 24
+  },
+  {
+    "name": "SH00009",
+    "episode": "E00000",
+    "sequence": "SQ00000",
+    "nb_frames": 23
+  }
+]

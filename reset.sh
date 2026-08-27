@@ -1,1 +1,1 @@
-docker volume rm zou-storage
+./stop.sh && docker volume rm zou-storage
